@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civic Sense Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background-color: #e6f2f8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 15px 20px;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+        }
+
+        nav {
+            float: right;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        main {
+            flex: 1;
+            padding: 30px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .welcome-section {
+            background-color: #1abc9c;
+            color: #fff;
+            padding: 30px 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .welcome-section h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .welcome-section p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        p, ul {
+            margin-bottom: 15px;
+            color: #34495e;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .tip-card {
+            background-color: #f0f8ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #1abc9c;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        .tip-card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                float: none;
+                margin-top: 10px;
+            }
+
+            header h1 {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <h1>Civic Sense Guide</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="track.html">Track Issue</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <h2>Welcome to the Civic Sense Reporting System</h2>
+            <p>This guide explains how you can use our platform to report civic issues like potholes, garbage dumping, and streetlight failures in your area. It also shows how you can track the progress of your complaint and stay updated on resolutions. Together, let’s make our city safer and cleaner!</p>
+        </div>
+
+        <!-- Steps -->
+        <div class="tip-card">
+            <h3>1. Report an Issue</h3>
+            <p>Go to the <strong>Report Issue</strong> page and fill in details like your name, issue type, location, and a short description. You can also upload an image to make the complaint more clear for authorities.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>2. Track Your Complaint</h3>
+            <p>After submitting, you’ll receive a unique <strong>Issue ID</strong>. Use this ID on the <strong>Track Issue</strong> page to check the current status of your complaint (Pending, In Progress, or Resolved).</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>3. Stay Updated</h3>
+            <p>Our system keeps your report updated with action details. Once authorities take action, the status will change automatically, and you’ll know the progress without needing to call offices.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>4. Why This Matters</h3>
+            <p>By using this system, citizens can directly highlight problems in their community and hold authorities accountable. It ensures transparency, saves time, and helps improve the quality of life in our cities.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>5. Quick Demo</h3>
+            <ul>
+                <li>Report: “Pothole near Shaniwar Wada, Pune”</li>
+                <li>Track using Issue ID: ISSUE-1023</li>
+                <li>See status: “✅ Resolved on 15 Sept 2025”</li>
+            </ul>
+            <p>This is how simple and effective reporting with Civic Sense can be.</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Civic Sense Reporting System | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
